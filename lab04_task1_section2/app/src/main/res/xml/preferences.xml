@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="MY PREFERENCE CATEGORY">
+        <CheckBoxPreference
+            android:key="background_red"
+            android:title="Cấu hình màu nền"
+            android:summaryOn="Checked để tô màu đỏ, unchecked để tô màu xanh"
+            android:summaryOff="Checked để tô màu đỏ, unchecked để tô màu xanh"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+</PreferenceScreen>
